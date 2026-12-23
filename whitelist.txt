@@ -163,6 +163,7 @@ api.mixpanel.com
 api.msn.com
 api.newsguardtech.com
 api.paradox-interactive.com
+api.petivity.com
 api.pushbullet.com
 api.qrserver.com
 api.reddit.com
